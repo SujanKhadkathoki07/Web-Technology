@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="number" id="qty1"></td>
+            <td><input type="number" id="rate1"></td>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="number" id="qty2"></td>
+            <td><input type="number" id="rate2"></td>
+        </tr>
+        <tr>
+            <th colspan=2> <button style="width: 300px;" onclick="fn()">Total</button> </th>
+            <th > <input type="text" id="total" readonly> </th>
+        </tr>
+    </table>
+    <script>
+        function fn()
+        {
+            qty1=document.getElementById("qty1").value;
+            rate1=document.getElementById("rate1").value;
+            qty2=document.getElementById("qty2").value;
+            rate2=document.getElementById("rate2").value;
+             document.getElementById("total").value=qty1*rate1+qty2*rate2;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    
+    <table border="1">
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+        </tr>
+        <tr>
+            <th>Laptop</th>
+            <th>1000</th>
+            <th>
+                <input type="number" id="laptop">
+            </th>
+        </tr>
+        <tr>
+            <th>Mobile</th>
+            <th>2000</th>
+            <th>
+                <input type="number" id="mobile">
+            </th>
+        </tr>
+    </table>
+    <br>
+    Total: <span id="cost"></span>
+    <br>
+    <button onclick="calculate()">Calculate Total</button>
+    
+</body>
+<script>
+    function calculate()
+    {
+        var Lap=document.getElementById('laptop').value;
+        var Mob=document.getElementById('mobile').value;
+        var cost= document.getElementById('cost');
+        cost.innerHTML= Lap*1000+Mob*2000;
+    }
+</script>
+</html>

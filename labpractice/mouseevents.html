@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse events</title>
+</head>
+<body>
+    <H2 id="key" mouseover="over()" onmouseout="out()" onmouseup="up()" onmousedown="down()">lt`s check mouse events</H2>
+</body>
+<script>
+    //for onmouseover
+    function over()
+    {
+        document.getElementById('key').innerHTML=alert("mouseover event is occured..!!!");    
+    }
+
+    //for onmouseout event
+
+    function out()
+    {
+        document.getElementById('out').innerHTML=alert("mouseout event is occured..!!");
+    }
+
+
+    //for onmouseup and on mousedown event
+
+    function up()
+    {
+        document.getElementById('key').innerHTML=alert("mouse up event is occured");
+    }
+
+    //for onmousedown
+    function down()
+    {
+        document.getElementById('key').innerHTML=alert("mouse down event is occured");
+    }
+</script>
+</html>

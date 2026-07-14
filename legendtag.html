@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>legendtag</title>
+</head>
+<body>
+    <form method="post" style="background-color: aqua;border-radius: 10px;">
+        <caption style="align-items: center;">Registration from</caption>
+
+
+        <fieldset>
+            <!--for registration using legend tag-->
+            <legend style="text-align: center;">Registration</legend>
+
+            <!--after legend tag always use label tag-->
+            <label>
+                Firstname:<input type="text" placeholder="firstname">
+            </label>
+
+
+            <label>
+                Lastname:<input type="text" placeholder="lastname">
+            </label>
+
+            <label>
+                Age:<input type="number" placeholder="18-25">
+            </label>
+
+            <br>
+            <br>
+
+            <label>
+            Email:<input type="email" placeholder="ncit@edu.np">
+            </label>
+
+
+            <label>
+                Phone:<select name="phone">
+                    <option value="+977" selected>+977</option>
+                    <option value="082">082</option>
+                </select>
+            </label>
+
+
+            <label>
+                <input type="number" placeholder="98********" maxlength="10">
+            </label>
+
+            <br>
+            <br>
+
+            <label>
+                Address<select name="address">
+                    <option value="KTM" selected>KTM</option>
+                    <option value="Pokhara" >Pokhara</option>
+                    <option value="Butwal">Butwal</option>
+                </select>
+            </label>
+
+            <label>
+                Gender:<input type="radio" name="gender">male
+                <input type="radio" name="gender">female
+                <input type="radio" name="gender">others
+            </label>
+        </fieldset>
+
+
+            <!--Similarly using legend tag for credentials-->
+        <fieldset>
+            <legend style="text-align: center;">Credentials</legend>
+
+
+            <label>
+                Username:<input type="text">
+            </label>
+
+            <label>
+                password:<input type="password">
+            </label>
+
+        </fieldset>
+
+        <br>
+        <br>
+
+        <fieldset>
+            <legend id="legend">Hobbies</legend>
+            <label>
+                Hobby:<input type="checkbox" name="hobby" checked>cricket
+                <input type="checkbox" name="hobby">music
+                <input type="checkbox" name="hobby">football
+            </label>
+
+        </fieldset>
+
+        <br>
+        <br>
+        Faculty:
+        <input type="checkbox" name="Faculty" checked>IT
+        <input type="checkbox" name="Faculty">BCA
+        <input type="checkbox" name="Faculty">Engineering
+
+        <br>
+        <br>
+        University:<input type="text" placeholder="pokhara university" readonly>
+        <br>
+        <br>
+        <!--input type ma file rakhda aafai file choosen/no file choosen aauxa-->
+        Photo:<input type="file" required>
+        color:<input type="color">
+        <br>
+        <span>Message<textarea rows="10" cols="12">Type your comment here</textarea></span>
+       
+        <br>
+        <br>
+        <input type="submit" value="submit">
+        <input type="submit" value="Reset">
+        <input type="submit" value="OK">
+    
+    </form>
+    
+</body>
+</html>
